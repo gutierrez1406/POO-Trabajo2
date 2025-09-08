@@ -1,2 +1,7 @@
 # POO-Trabajo2
-Naomy Arled Gutiérrez Sedano
+
+Programas sobre el tema: Estructuras Repetitivas
+
+- Naomy Arled Gutiérrez Sedano
+- 24150568
+
